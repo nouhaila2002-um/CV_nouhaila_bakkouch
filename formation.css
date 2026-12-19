@@ -1,0 +1,53 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: beige;
+    color: #333;
+}
+
+header {
+    background-color: black;
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+section {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+h1 {
+    margin-bottom: 30px;
+}
+
+.card {
+    background-color: white;
+    padding: 25px;
+    margin: 20px auto;
+    width: 60%;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px #ccc;
+}
+
+footer {
+    background-color: black;
+    color: white;
+    padding: 30px;
+}
+
+.footer-contact h3 {
+    color: beige;
+}
+
+.footer-contact {
+    text-align: center;
+}
